@@ -1,0 +1,19 @@
+[package]
+name = "hardware-resource-monitor"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+anyhow   = "1"
+sysinfo  = "0.30"
+crossterm = "0.27"
+ratatui  = "0.26"
+ctrlc    = "3"
+clap     = { version = "4", features = ["derive"] }
+chrono   = { version = "0.4", default-features = false, features = ["clock"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "z"
