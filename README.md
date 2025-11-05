@@ -1,3 +1,4 @@
+![Build Status](https://github.com/AntLev22/hardware-resource-monitor/actions/workflows/ci.yml/badge.svg)
 \# Hardware Resource Monitor
 
 
